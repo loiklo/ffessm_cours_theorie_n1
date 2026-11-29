@@ -71,16 +71,16 @@ $$
 ---
 ## Question
 
-Pourquoi ca fait "Pshiiiit" quand on ouvre une bouteille de Coca Cola?
+Pourquoi ca fait "Pshiiiit" quand on ouvre une bouteille de Coca Cola ?
 
 ---
 ![bg right fit](media/cola1.png)
 ## Pshiiiit (étape 1)
 
-* La pression extérieure est de **1 bar**
-* A la fabrication, on injecte du gaz sous pression à environ **3 bars** dans la bouteille
+* La pression extérieure est de **1 bar**
+* A la fabrication, on injecte du gaz sous pression à environ **3 bars** dans la bouteille
 
-  (3 bars correspond à la pression de l'air qu'un plongeur respire à 20m)
+  (3 bars correspond à la pression de l'air qu'un plongeur respire à 20 m)
 
 ---
 ![bg right fit](media/cola2.png)
@@ -94,16 +94,16 @@ Pourquoi ca fait "Pshiiiit" quand on ouvre une bouteille de Coca Cola?
 ## Pshiiiit (étape 3)
 
 * Ouverture rapide du bouchon
-* Le gaz à 3 bars veut reprendre son volume initial à 1 bar
+* Le gaz à 3 bars veut reprendre son volume initial à 1 bar
 * Le gaz dissous n'a pas le temps de quitter le liquide et repasse à l'état gazeux dans le liquide
-* Ca fait Pshiiit!
+* Ca fait Pshiiit !
 
 ---
 ## Question
 
-Comment fait-on pour ne pas que ca déborde?
+Comment fait-on pour ne pas que ca déborde ?
 
-Réponse: On ouvre la bouteille doucement, pour laisser le temps au gaz dissous de s'échapper du liquide lors du passage à l'état gazeux.
+* Réponse : On ouvre la bouteille doucement, pour laisser le temps au gaz dissous de s'échapper du liquide lors du passage à l'état gazeux.
 
 ---
 <!--
@@ -119,25 +119,25 @@ _footer: 'Expérience > **Désaturation** > Procédures > Paliers/Ordinateurs > 
 ![bg right fit](media/o2n2nutella.png)
 ## L'azote
 
-Version simplifiée de l'air :
-- 21% d'Oxygène (O₂)
-- 79% d'Azote (N₂)
+Version simplifiée de l'air :
+* 21 % d'Oxygène (O₂)
+* 79 % d'Azote (N₂)
 
-L'oxygène est utilisé par le corps pour son fonctionnement
+* L'oxygène est utilisé par le corps pour son fonctionnement
 
-**L'azote** n'est pas utilisé: il **est dissous et stocké dans l'organisme**
+* **L'azote** n'est pas utilisé : il **est dissous et stocké dans l'organisme**
 
 ---
 ![bg right fit](media/descente2.png)
 ## Descente / Explo
 
-A la surface: 1 bar
-A 10m: 2 bars
-A 20m: 3 bars
+A la surface : 1 bar
+A 10 m : 2 bars
+A 20 m : 3 bars
 
-Quand la pression augmente:
-- La **concentration** en azote dans l'air respiré du détendeur augmente
-- Une plus grande quantité d'azote est **dissoute** dans le corps, et donc stockée
+Quand la pression augmente :
+* La **concentration** en azote dans l'air respiré du détendeur augmente
+* Une plus grande quantité d'azote est **dissoute** dans le corps, et donc stockée
 
 ---
 ![bg right fit](media/remontée.png)
@@ -157,36 +157,54 @@ Quand la pression augmente:
 * C'est l'**Accident De Désaturation**
 
 ---
+## Symptome
+
+* Parfois aucun : On ne s'en rend pas compte, ou on ne veut pas s'en rendre compte.
+* Fatigue, perte d'apétit, céphalés, sensation de malaise, trouble de la vision, trouble de l'élocution, ...
+* Peu survenir plusieurs heures après la plongée
+
+---
+## Conduite à tenir
+
+* Après la plongée :
+  - Se surveiller et surveiller les autres
+
+* En cas d'ADD :
+  - Mise sous oxygène
+  - Appel des secours
+  - Caisson hyperbare
+
+---
 <!--
 _backgroundColor: black
 _footer: 'Expérience > Désaturation > **Procédures** > Paliers/Ordinateurs > Remontées anormales > Conclusion'
 -->
 
-# **Procédures**
+# **Procédures de désaturation**
 *"La liberté s’arrête là où commence le formulaire 47B."*
 
 ---
 ![bg right fit](media/petites_bulles.png)
 ## Vitesse de remontée
 
-- 9 à 12m / minute
-- ... et encore plus lent sur les quelques derniers mètres
-- Mesurable avec un ordinateur ou à la vitesse des petites bulles
-- Ou tout simplement, rester au niveau du GP
+* 9 à 12 m / minute
+* ... et encore plus lent sur les quelques derniers mètres
+* Mesurable avec un ordinateur ou à la vitesse des petites bulles
+* Ou tout simplement, rester au niveau du GP
 
 ---
 ![bg right fit](media/palier_sécu.png)
 ## Palier de sécurité
 
-- N'est pas obligatoire mais recommandé selon les conditions de plongée
-- Entre 3 et 5 minutes, entre 3 et 5 mètres
+* N'est pas obligatoire mais recommandé selon les conditions de plongée
+* Entre 3 et 5 minutes, entre 3 et 5 mètres
 
 ---
 ![bg left fit](media/apéro.png)
 ## Paliers obligatoires
 
-- Plus la plongée est profonde et/ou longue, plus grande est la quantité d'azote dissoute dans l'organisme, plus il y en aura à éliminer.
-- Parfois, la vitesse de remontée adéquate ne suffit pas, il faut donc faire des paliers obligatoires en fin de plongée.
+* Plus la plongée est profonde et/ou longue, plus grande est la quantité d'azote dissoute dans l'organisme, plus il y en aura à éliminer.
+* Parfois, la vitesse de remontée adéquate ne suffit pas, il faut donc faire des paliers obligatoires en fin de plongée.
 
 ---
 <!--
@@ -194,27 +212,29 @@ _footer: 'Expérience > Désaturation > Procédures > **Paliers/Ordinateurs** > 
 _backgroundColor: black
 -->
 # **Calcul des paliers**
-*"Plutôt Casio ou Texas Instrument?"*
+*"Plutôt Casio ou Texas Instrument ?"*
 
 ---
 ## Calcul des paliers
 
-La profondeur et la durée des paliers sont déterminées par:
-- Les tables MN90 / FFESSM
+La profondeur et la durée des paliers sont déterminées par :
+* Les tables MN90 / FFESSM
 ou
-- Les ordinateurs de plongée
+* Les ordinateurs de plongée
 
 ---
 ![bg right fit](media/tables.jpg)
 ## Les tables MN90 / FFESSM
 
-MN = Marine Nationnale
-90 = 1990
+**MN** = Marine Nationnale
+**90** = 1990
 
-Exemple:
-Plongée de 50mn avec une profondeur max à 19m
+Exemple :
+Plongée de 50 mn avec une profondeur max à 19 m
 
-Et si on reste 51mn?
+"Et si on reste 51 mn ?"
+
+"Et si on replonge cet aprèm ?"
 
 ---
 ## Limite de la table MN90
@@ -231,24 +251,25 @@ Calcul la quantité d'azote stockée dans l'organisme en temps réel en fonction
 ---
 ## Les ordinateurs (utilisation)
 
-- N'est pas obligatoire pour les PN1
-- Affiche la profondeur, la durée et le temps avant palier ou les paliers éventuels, ainsi que la vitesse de remontée
-- Permet de planifier ses plongées
-- Peut-être "durci" suivant la forme, l'age, la température, etc...
-- Un ordinateur ne se prête pas entre les plongées d'un même séjour (calcul de l'azote résiduel entre les plongées)
-- Il faut s'assurer du bon fonctionnement avant de plonger
-- **!!! LIRE LA NOTICE, s'approprier son ordinateur !!!**
+* N'est pas obligatoire pour les PN1
+* Affiche la profondeur, la durée et le temps avant palier ou les paliers éventuels, ainsi que la vitesse de remontée
+* Permet de planifier ses plongées
+* Peut-être "durci" suivant la forme, l'age, la température, etc...
+* Un ordinateur ne se prête pas entre les plongées d'un même séjour (calcul de l'azote résiduel entre les plongées)
+* Il faut s'assurer du bon fonctionnement avant de plonger
+* **!!! LIRE LA NOTICE, s'approprier son ordinateur !!!**
 
 ---
 ## Démo simulateur
 
 https://antjac.github.io/DiveComputerSimulator/
 
-Mares Quad Air, durcissement: P2
+Ordinateur : Mares Quad Air
+Durcissement de l'algorithme : P2
 
-- Simulation 1: 0mn => 19m; 15mn => 12m; 50mn => 0m
+- Simulation 1 : 0 mn => 19 m; 15 mn => 12 m; 50 mn => 0 m
 
-- Simulation 2: 0mn => 19,5m; 40mn => 10m; 50mn => 0m
+- Simulation 2 : 0 mn => 19,5 m; 40 mn => 10 m; 50 mn => 0 m
 
 ---
 ## La courbe de sécurité
@@ -256,11 +277,11 @@ Mares Quad Air, durcissement: P2
 C'est la liste des **plongées sans paliers** des tables MN90.
 | Profondeur | Durée maximale sans palier |
 |:----------:|:--------------------------:|
-| 10 m       | 5 h 30                     |
-| 12 m       | 2 h 15                     |
-| 15 m       | 1 h 15                     |
-| 18 m       | 50 min                     |
-| 20 m       | 40 min                     |
+| 10 m       | 5 h 30                     |
+| 12 m       | 2 h 15                     |
+| 15 m       | 1 h 15                     |
+| 18 m       | 50 min                     |
+| 20 m       | 40 min                     |
 
 ---
 <!--
@@ -276,21 +297,26 @@ _backgroundColor: black
 ![bg right fit](media/jetpack.png)
 ## Remontée rapide
 
-- Définition: Non respect de la vitesse de remontée et des paliers
-- En moins de 3 minutes, être redescendu à mi-profondeur et faire un palier de 5mn, puis ajouter 1mn à 6m, puis 5mn à 3m.
+* Définition : Non respect de la vitesse de remontée sur plus de 10 m et/ou des paliers obligatoires
+
+* En moins de 3 minutes, être redescendu à mi-profondeur et faire un palier de 5 mn, puis ajouter 1 mn à 6 m, puis 5 mn à 3 m.
+
+* Ou déclenchement des secours
 
 ---
 ## Interruption de palier obligatoire
 
-Redescendre au niveau du palier interrompu et le reprendre à 0 en le majorant de 3mn.
+* Redescendre au niveau du palier interrompu et le reprendre à 0 en le majorant de 3 mn.
+
+* Ou déclenchement des secours
 
 ---
 ## Remontée isolée
 
-En cas de remonté seul:
-- Respecter la vitesse de remontée (ordinateur ou petites bulles)
-- Repecter les paliers obligatoires
-- Ne pas faire le palier de sécurité
+En cas de remonté seul :
+* Respecter la vitesse de remontée (ordinateur ou petites bulles)
+* Repecter les paliers obligatoires
+* Ne pas faire le palier de sécurité
 
 ---
 <!--
@@ -305,11 +331,12 @@ _footer: 'Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Remo
 
 ## Ce qu'il faut retenir
 
-- Ne pas être sous le GP lors de la descente
-- Suivre le GP lors de l'exploration
-- Ne pas être au dessus du GP à la remontée
-- En cas de remonté isolé, respecter la vitesse de 9 à 12m/mn (petites bulles si pas d'ordinateur) et les paliers obligatoires
-- Il est conseillé de plonger dans la courbe de sécurité pour s'affranchir des paliers obligatoires
+* Ne pas être sous le GP lors de la descente
+* Suivre le GP lors de l'exploration
+* Ne pas être au dessus du GP à la remontée
+* En cas de remonté isolé, respecter la vitesse de 9 à 12 m/mn (petites bulles si pas d'ordinateur) et les paliers obligatoires
+* Il est conseillé de plonger dans la courbe de sécurité pour s'affranchir des paliers obligatoires
+* **!!! S'approprier son ordinateur !!!**
 
 ---
 <!--
@@ -326,7 +353,7 @@ Plan et textes BIO, sans OGM, ni IA
 Illustrations générées avec OpenAI
 Sous licence Creative Common (CC BY-NC-SA)
 https://github.com/loiklo/ffessm_cours_theorie_n1
-Plan: Stéphane Marques (E2/A-17-774459)
-Contenu: Stéphane Marques (E2/A-17-774459) / Alexandre Pierret (E1/A-03-059592)
-Prompts illustration: Alexandre Pierret (E1/A-03-059592)
-Relecture et correction: Nourrani Lignier (E4/A-05-246579)
+Plan : Stéphane Marques (E2/A-17-774459)
+Contenu : Stéphane Marques (E2/A-17-774459) / Alexandre Pierret (E1/A-03-059592)
+Prompts illustration : Alexandre Pierret (E1/A-03-059592)
+Relecture et correction : Nourrani Lignier (E4/A-05-246579)
