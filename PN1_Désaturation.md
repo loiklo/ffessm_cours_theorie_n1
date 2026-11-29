@@ -72,7 +72,7 @@ $$
 ---
 ## Question
 
-Pourquoi ca fait "Pshiiiit" quand on ouvre une bouteille de Coca Cola ?
+Pourquoi ça fait "Pshiiiit" quand on ouvre une bouteille de Coca-Cola ?
 
 ---
 ![bg right fit](media/cola1.png)
@@ -97,12 +97,12 @@ Pourquoi ca fait "Pshiiiit" quand on ouvre une bouteille de Coca Cola ?
 * Ouverture rapide du bouchon
 * Le gaz à 3 bars veut reprendre son volume initial à 1 bar
 * Le gaz dissous n'a pas le temps de quitter le liquide et repasse à l'état gazeux dans le liquide
-* Ca fait Pshiiit !
+* Ça fait Pshiiiit !
 
 ---
 ## Question
 
-Comment fait-on pour ne pas que ca déborde ?
+Comment fait-on pour ne pas que ça déborde ?
 
 * Réponse : On ouvre la bouteille doucement, pour laisser le temps au gaz dissous de s'échapper du liquide lors du passage à l'état gazeux.
 
@@ -121,8 +121,8 @@ _footer: 'Expérience > **Désaturation** > Procédures > Paliers/Ordinateurs > 
 ## L'azote
 
 Version simplifiée de l'air :
-* 21 % d'Oxygène (O₂)
-* 79 % d'Azote (N₂)
+* 21 % d'oxygène (O₂)
+* 79 % d'azote (N₂)
 
 * L'oxygène est utilisé par le corps pour son fonctionnement
 
@@ -145,9 +145,9 @@ Quand la pression augmente :
 ## Remontée
 
 * La pression de l'air respiré diminue, la **concentration** en azote diminue
-* L'azote va repasser sous forme **gazeuze** et être éliminé par les poumons lors de la respiration ...
+* L'azote va repasser sous forme **gazeuse** et être éliminé par les poumons lors de la respiration ...
 * ... à condition de lui laisser le temps ...
-* ... grace à une vitesse de remontée adéquate.
+* ... grâce à une vitesse de remontée adéquate.
 
 ---
 ![bg left fit](media/o2n2add.png)
@@ -158,11 +158,11 @@ Quand la pression augmente :
 * C'est l'**Accident De Désaturation**
 
 ---
-## Symptome
+## Symptôme 
 
-* Parfois aucun : On ne s'en rend pas compte, ou on ne veut pas s'en rendre compte.
-* Fatigue, perte d'apétit, céphalés, sensation de malaise, trouble de la vision, trouble de l'élocution, ...
-* Peu survenir plusieurs heures après la plongée
+* Parfois aucun : on ne s'en rend pas compte, ou on ne veut pas s'en rendre compte.
+* Fatigue, perte d'appétit, céphalées, sensation de malaise, trouble de la vision, trouble de l'élocution, ...
+* Peut survenir plusieurs heures après la plongée
 
 ---
 ## Conduite à tenir
@@ -213,7 +213,7 @@ _footer: 'Expérience > Désaturation > Procédures > **Paliers/Ordinateurs** > 
 _backgroundColor: black
 -->
 # **Calcul des paliers**
-*"Plutôt Casio ou Texas Instrument ?"*
+*"Plutôt Casio ou Texas Instruments ?"*
 
 ---
 ## Calcul des paliers
@@ -227,7 +227,7 @@ ou
 ![bg right fit](media/tables.jpg)
 ## Les tables MN90 / FFESSM
 
-**MN** = Marine Nationnale
+**MN** = Marine Nationale
 **90** = 1990
 
 Exemple :
@@ -246,7 +246,7 @@ Les tables supposent que nous avons passé tout le temps de plongée au fond.
 ---
 ## Les ordinateurs (fonctionnement)
 
-Calcul la quantité d'azote stockée dans l'organisme en temps réel en fonction de la profondeur.
+Calcule la quantité d'azote stockée dans l'organisme en temps réel en fonction de la profondeur.
 ![center height:500px](media/plongée_ordi.png)
 
 ---
@@ -255,7 +255,7 @@ Calcul la quantité d'azote stockée dans l'organisme en temps réel en fonction
 * N'est pas obligatoire pour les PN1
 * Affiche la profondeur, la durée et le temps avant palier ou les paliers éventuels, ainsi que la vitesse de remontée
 * Permet de planifier ses plongées
-* Peut-être "durci" suivant la forme, l'age, la température, etc...
+* Peut être "durci" suivant la forme, l'âge, la température, etc...
 * Un ordinateur ne se prête pas entre les plongées d'un même séjour (calcul de l'azote résiduel entre les plongées)
 * Il faut s'assurer du bon fonctionnement avant de plonger
 * **!!! LIRE LA NOTICE, s'approprier son ordinateur !!!**
@@ -298,7 +298,7 @@ _backgroundColor: black
 ![bg right fit](media/jetpack.png)
 ## Remontée rapide
 
-* Définition : Non respect de la vitesse de remontée sur plus de 10 m et/ou des paliers obligatoires
+* Définition : Non-respect de la vitesse de remontée sur plus de 10 m et/ou des paliers obligatoires
 
 * En moins de 3 minutes, être redescendu à mi-profondeur et faire un palier de 5 mn, puis ajouter 1 mn à 6 m, puis 5 mn à 3 m.
 
@@ -314,9 +314,9 @@ _backgroundColor: black
 ---
 ## Remontée isolée
 
-En cas de remonté seul :
+En cas de remontée seul :
 * Respecter la vitesse de remontée (ordinateur ou petites bulles)
-* Repecter les paliers obligatoires
+* Respecter les paliers obligatoires
 * Ne pas faire le palier de sécurité
 
 ---
@@ -334,8 +334,8 @@ _footer: 'Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Remo
 
 * Ne pas être sous le GP lors de la descente
 * Suivre le GP lors de l'exploration
-* Ne pas être au dessus du GP à la remontée
-* En cas de remonté isolé, respecter la vitesse de 9 à 12 m/mn (petites bulles si pas d'ordinateur) et les paliers obligatoires
+* Ne pas être au-dessus du GP à la remontée
+* En cas de remontée isolée, respecter la vitesse de 9 à 12 m/mn (petites bulles si pas d'ordinateur) et les paliers obligatoires
 * Il est conseillé de plonger dans la courbe de sécurité pour s'affranchir des paliers obligatoires
 * **!!! S'approprier son ordinateur !!!**
 
@@ -352,7 +352,7 @@ _backgroundColor: black
 ## **Crédits**
 Plan et textes BIO, sans OGM, ni IA
 Illustrations générées avec OpenAI
-Sous licence Creative Common (CC BY-NC-SA)
+Sous licence Creative Commons (CC BY-NC-SA)
 https://github.com/loiklo/ffessm_cours_theorie_n1
 Plan : Stéphane Marques (E2/A-17-774459)
 Contenu : Stéphane Marques (E2/A-17-774459) / Alexandre Pierret (E1/A-03-059592)
