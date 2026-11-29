@@ -1,0 +1,24 @@
+@Créer une image Génère une image avec les caractéristiques suivantes:\
+\
+\- Style bande dessiné\
+\- Une image, verticale, en PNG avec un fond transparent\
+\
+Représente une veine avec des molécules d'O₂, de N₂ et d'autres sans nom dans le sang.
+Fait traverser la veine de bas en haut de l'image
+Ne met pas de légende
+Nomme uniquement les molécules O₂ et N₂, directement dans les molécules.
+Les molécules d'O₂ sont en rouge
+Les molécules de N₂ sont en violet
+Ajoute des mini pot de Nutella comme si c'était des molécules
+
+Organise le dessin de tel sorte qu'on puisse le faire évoluer en montrant ce qu'il se passe lors d'un accident de désaturation en plongée. Autrement dit, met suffisamment de molécules pour qu'on puisse montrer le fait qu'ils vont agréger ensemble sur une prochaine itération de l'illustration.
+
+
+
+
+
+##############################
+
+
+
+

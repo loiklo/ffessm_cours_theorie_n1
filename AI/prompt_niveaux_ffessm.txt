@@ -1,0 +1,18 @@
+Génère une image avec les caractéristiques suivantes:
+
+- Personnages style bande dessiné, légèrement sarcastique
+- en PNG, au format vertical
+- Correspondant au tableau suivant:
+
+
+| Exploration                 | Enseignement
+|-----------------------------|
+|             | Niveau 5 (DP) |
+| Encadrement |---------------|
+|             | Niveau 4 (GP) | Moniteur E4
+|-----------------------------|
+|             | Niveau 3      | Moniteur E3 (DP)
+
+Niveau 2      | Initiateur E2
+
+Niveau 1      | Initiateur E1

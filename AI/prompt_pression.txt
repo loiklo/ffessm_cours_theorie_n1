@@ -1,0 +1,7 @@
+Génère une image avec les caractéristiques suivantes:
+
+- Style bande dessiné
+- Une image, verticale, en PNG avec un fond transparent
+
+- Un plongeur qui est en train de remonter le long d'une corde
+- Il cherche à voir les toutes petites bulles de l'air qu'il rejète avec une loupe

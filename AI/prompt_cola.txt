@@ -1,0 +1,31 @@
+Créer une image L'objectif est d'illustrer le principe de diffusion d'un gaz dans un liquide jusqu'à saturation en utilisant un exemple avec du cola.
+
+Cette image est l'étape 1.
+
+Génère une image avec les caractéristiques suivantes:
+
+- Style bande dessiné
+- une bouteille sur une table en extérieur
+- le décord lointain est l'océan, on est au bord de mer et il faut beau
+- Ne donne pas d'explication, génère simplement l'image
+- format PNG, vertical
+- le modèle sera une bouteille de cola rempli de liquide au 4/5ème
+- des grosses bulles de CO2 à l'extérieur sont comprimées et injectées dans la bouteille dans la partie haute (le 1/5ème en haut)
+- les petites bulles sont très sérrées dans cette partie haut
+- une petite machine simple, qui fait office de compresseur prend les grosses bulles à l'extérieur, et envoi des petites bulles à l'intérieur
+- met un bouchon sur la bouteille pour montrer que c'est hermétique
+- il ne doit pas y avoir de bulle dans le liquide, uniquement dans la partie haute
+
+#############################
+
+On va générer l'image de l'étape 2 pour illustrer la diffusion.
+Reprend la même image, mais les petites bulles se sont éparpillées dans toute la bouteille (partie haute et liquide)
+retire le compresseur et le tuyau
+recentre la bouteille au milieu de l'image
+
+#############################
+
+On va générer l'image de l'étape 3 quand on ouvre la bouteille.
+Retire le bouchon de la bouteille
+Les petites bulles comprimées reprennent leur taille initiale
+Le cola déborde de la bouteille

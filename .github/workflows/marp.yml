@@ -39,23 +39,26 @@ jobs:
 
       - name: Générer HTML, PDF et PPTX
         run: |
-          npx marp PN1_Règlementation.md \
-            --html \
-            --allow-local-files \
-            --output dist/index.html
+          for cours in PN1_Règlementation PN1_Désaturation; do
+            npx marp "$cours.md" \
+              --html \
+              --allow-local-files \
+              --output "dist/$cours.html"
 
-          npx marp PN1_Règlementation.md \
-            --pdf \
-            --allow-local-files \
-            --output dist/PN1_Règlementation.pdf
+            npx marp "$cours.md" \
+              --pdf \
+              --allow-local-files \
+              --output "dist/$cours.pdf"
 
-          npx marp PN1_Règlementation.md \
-            --pptx \
-            --allow-local-files \
-            --output dist/PN1_Règlementation.pptx
+            npx marp "$cours.md" \
+              --pptx \
+              --allow-local-files \
+              --output "dist/$cours.pptx"
+          done
 
-      - name: Copier les ressources
+      - name: Copier la page d'accueil et les ressources
         run: |
+          cp site/index.html dist/index.html
           cp -r media dist/media
 
       - name: Envoyer l'artefact GitHub Pages

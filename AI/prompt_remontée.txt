@@ -1,0 +1,8 @@
+Génère une image avec les caractéristiques suivantes:
+
+- Style bande dessiné
+- Une image, verticale, en PNG avec un fond transparent
+
+- Une palanquée de 3 plongeurs dont un GP (guide de palanquée, identifié GP sur l'image)
+- La palanquée est en train de remonter en surface tranquillement
+- Le GP se trouve légèrement au dessus

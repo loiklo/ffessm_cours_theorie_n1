@@ -1,0 +1,24 @@
+Génère une image avec les caractéristiques suivantes:
+
+- Style bande dessiné, légèrement sarcastique
+- Une image, format carré, en PNG avec un fond transparent
+
+- La scène représente 3 personnages sur un bateau de plongée
+
+Le premier personnage "Nourrani":
+- est un plongeur équipé de sa bouteille, gilet, détendeur, palme, masque
+- il est encore mouillé de sa plongée qui vient d'avoir lieu
+
+
+Un second personnage "Alex":
+- en combinaison de plongée uniquement, sans cagoule
+- est debout sur un rebord du bateau avec un decapsuleur géant
+- Le décapsuleur géant est positionné pour décapsuler "Nourrani".
+- La scène se passe juste avant le dernier mouvement de décapsulage
+- Il regarde le 3ème personnage et lui dit: "Si je le décapsule, tu penses qu'il fait "Pshiiit" ?"
+
+Le troisième personnage "Stéph":
+- en combinaison de plongée uniquement, sans cagoule
+- il regarde regarde Alex sans rien dire, dépité de la bétise du second
+
+Affiche les noms des personnages de façon a ce que ce soit lisible.

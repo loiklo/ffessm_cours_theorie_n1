@@ -1,0 +1,14 @@
+Génère une image avec les caractéristiques suivantes:
+
+- Style bande dessiné, légèrement sarcastique
+- Format 16/8ème
+
+Je souhaite représenter ce que calcul un ordinateur de plongée.
+Entre l'immerssion et le début de la remontée, il y a 50mn
+Représente une plongée avec un profil classique:
+- descente à 19m
+- reste à 19m pendant 10mn
+- remonte à 12m
+- reste à 12m jusqu'à 50mn
+- remonte à 3m pour le palier pendant 4 minutes
+- puis remontée à la surface

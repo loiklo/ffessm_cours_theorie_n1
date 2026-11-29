@@ -1,0 +1,18 @@
+ Créer une image  Génère une image avec les caractéristiques suivantes:
+
+- Style bande dessiné, légèrement sarcastique
+- Les personnage d'ont pas d'humeur particulière
+- Une image, verticale, en PNG avec un fond transparent
+
+Je veux illustrer le fait que la quantité de molécules augmente avec la profondeur pour un volume donnée
+
+Sur la partie gauche:
+- Une palanquée de 3 plongeurs dont un GP (guide de palanquée, identifié GP sur l'image)
+- Les plongeurs ont gilet, masque, détendeur, bouteille et palmes
+- La palanquée est en train de descendre en profondeur à plat tranquillement (pas la tête en bas)
+- Le GP se trouve légèrement en dessous
+
+Sur le coté droit:
+- illustre en haut de l'image, la surface à 1 bar un volume avec 8 molécule d'azote et 2 molécules d'oxygène.
+- en bas de l'image, à 20m de profondeur, le même volume qu'en haut, mais avec 24 molécule d'azote et 6 molécule d'oxygène
+

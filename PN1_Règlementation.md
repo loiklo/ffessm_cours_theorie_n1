@@ -28,6 +28,10 @@ style: |
   section footer strong {
     color: #ffffff;
   }
+  img[alt~="center"] {
+    display: block;
+    margin: 0 auto;
+  }
 ---
 <!--
 _backgroundColor: black

@@ -1,0 +1,14 @@
+Génère une image avec les caractéristiques suivantes:
+
+- Style bande dessiné, légèrement sarcastique
+- en PNG, au format 16/9
+- Il fait nuit
+- Style médiéval (sauf le plongeur)
+- Un plongeur est accroché à un bucher, il dit "21% d'oxygène et 79% d'azote"
+- Plusieurs physiciens autour du bucher
+- Un physicien tient une torche pour enflammer le bucher
+- Un physicien dit "Hérétique!"
+- Un physicien dit "Négationniste de la précision!"
+- Un physicien dit "Repentez-vous, mécréant de la décimale!"
+- Un physicien dit "À mort les arrondis blasphématoires!"
+- Un physicien dit "L'approximation est le chemin du démon!"
