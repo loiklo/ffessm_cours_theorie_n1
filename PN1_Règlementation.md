@@ -35,7 +35,7 @@ style: |
 ---
 <!--
 _backgroundColor: black
-_footer: v1.0 - 05/10/2026 - CC BY-NC-SA
+_footer: v1.1 - 29/11/2026 - CC BY-NC-SA
 -->
 
 # **Règlementation N1**

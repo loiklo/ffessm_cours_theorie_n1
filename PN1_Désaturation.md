@@ -50,7 +50,7 @@ _footer: '**Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Re
 -->
 ## Sommaire
 
-![center height:450px](media/salon.png)
+![center height:520px](media/salon.png)
 
 ---
 <!--
