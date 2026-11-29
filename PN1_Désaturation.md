@@ -2,6 +2,7 @@
 marp: true
 paginate: false
 theme: gaia
+math: mathjax
 style: |
   section {
     padding: 10px 70px; /* top, left */
