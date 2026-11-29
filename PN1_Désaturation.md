@@ -5,7 +5,7 @@ theme: gaia
 math: mathjax
 style: |
   section {
-    padding: 10px 70px; /* top, left */
+    padding: 10px 50px; /* top, left */
     background-image: url("media/fond.png");
     background-size: cover;
     background-position: center;
@@ -46,7 +46,7 @@ Alexandre Pierret
 
 ---
 <!--
-_footer: '**Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Remontées anormales > Conclusion**'
+_footer: '**Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Remontées anormales > Mémo**'
 -->
 ## Sommaire
 
@@ -55,7 +55,7 @@ _footer: '**Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Re
 ---
 <!--
 _backgroundColor: black
-_footer: '**Expérience** > Désaturation > Procédures > Paliers/Ordinateurs > Remontées anormales > Conclusion'
+_footer: '**Expérience** > Désaturation > Procédures > Paliers/Ordinateurs > Remontées anormales > Mémo'
 -->
 
 # **Expérience physique**
@@ -109,7 +109,7 @@ Comment fait-on pour ne pas que ça déborde ?
 ---
 <!--
 _backgroundColor: black
-_footer: 'Expérience > **Désaturation** > Procédures > Paliers/Ordinateurs > Remontées anormales > Conclusion'
+_footer: 'Expérience > **Désaturation** > Procédures > Paliers/Ordinateurs > Remontées anormales > Mémo'
 -->
 # **Désaturation**
 ![center height:450px](media/décapsulage.png)
@@ -165,20 +165,21 @@ Quand la pression augmente :
 * Peut survenir plusieurs heures après la plongée
 
 ---
+![bg left fit](media/crosscheck.png)
 ## Conduite à tenir
-
-* Après la plongée :
-  - Se surveiller et surveiller les autres
 
 * En cas d'ADD :
   - Mise sous oxygène
-  - Appel des secours
-  - Caisson hyperbare
+  - Déclenchement des secours
+
+* Après la plongée :
+  - Se surveiller et surveiller les autres
+  - Pas de sport, apnée, avion, altitude
 
 ---
 <!--
 _backgroundColor: black
-_footer: 'Expérience > Désaturation > **Procédures** > Paliers/Ordinateurs > Remontées anormales > Conclusion'
+_footer: 'Expérience > Désaturation > **Procédures** > Paliers/Ordinateurs > Remontées anormales > Mémo'
 -->
 
 # **Procédures de désaturation**
@@ -209,7 +210,7 @@ _footer: 'Expérience > Désaturation > **Procédures** > Paliers/Ordinateurs > 
 
 ---
 <!--
-_footer: 'Expérience > Désaturation > Procédures > **Paliers/Ordinateurs** > Remontées anormales > Conclusion'
+_footer: 'Expérience > Désaturation > Procédures > **Paliers/Ordinateurs** > Remontées anormales > Mémo'
 _backgroundColor: black
 -->
 # **Calcul des paliers**
@@ -286,13 +287,14 @@ C'est la liste des **plongées sans paliers** des tables MN90.
 
 ---
 <!--
-_footer: 'Expérience > Désaturation > Procédures > Paliers/Ordinateurs > **Remontées anormales** > Conclusion'
+_footer: 'Expérience > Désaturation > Procédures > Paliers/Ordinateurs > **Remontées anormales** > Mémo'
 _backgroundColor: black
 -->
 # **Remontées anormales**
 *- Remontée rapide*
 *- Interruption de palier*
 *- Remontée isolée*
+*- Remontée trop lente*
 
 ---
 ![bg right fit](media/jetpack.png)
@@ -307,7 +309,7 @@ _backgroundColor: black
 ---
 ## Interruption de palier obligatoire
 
-* Redescendre au niveau du palier interrompu et le reprendre à 0 en le majorant de 3 mn.
+* En moins de 3 minutes, redescendre au niveau du palier interrompu et le reprendre à 0 en le majorant de 3 mn.
 
 * Ou déclenchement des secours
 
@@ -320,12 +322,20 @@ En cas de remontée seul :
 * Ne pas faire le palier de sécurité
 
 ---
+![bg right fit](media/escargot.png)
+## Remontée trop lente
+
+* Les **tables MN90** : en cas de vitesse de remontée inférieure à 15 m / minute, le temps de la remontée doit être intégré dans le temps de plongée et il faut recalculer les paliers.
+
+* Avec **un ordinateur** : aucun problème puisque le calcul de la désaturation est fait en temps réel.
+
+---
 <!--
 _backgroundColor: black
-_footer: 'Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Remontées anormales > **Conclusion**'
+_footer: 'Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Remontées anormales > **Mémo**'
 -->
 
-# **Conclusion**
+# **Mémo**
 *><)))°>*
 
 ---
@@ -337,6 +347,7 @@ _footer: 'Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Remo
 * Ne pas être au-dessus du GP à la remontée
 * En cas de remontée isolée, respecter la vitesse de 9 à 12 m/mn (petites bulles si pas d'ordinateur) et les paliers obligatoires
 * Il est conseillé de plonger dans la courbe de sécurité pour s'affranchir des paliers obligatoires
+* Se surveiller et surveiller les autres pendant et après la plongée
 * **!!! S'approprier son ordinateur !!!**
 
 ---
