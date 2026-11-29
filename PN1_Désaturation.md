@@ -346,7 +346,8 @@ _footer: 'Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Remo
 * Suivre le GP lors de l'exploration
 * Ne pas être au-dessus du GP à la remontée
 * En cas de remontée isolée, respecter la vitesse de 9 à 12 m/mn (petites bulles si pas d'ordinateur) et les paliers obligatoires
-* Il est conseillé de plonger dans la courbe de sécurité pour s'affranchir des paliers obligatoires
+* Plonger dans la courbe de sécurité pour s'affranchir des paliers obligatoires
+* Pas d'effort, apnée ou altitude après la plongée
 * Se surveiller et surveiller les autres pendant et après la plongée
 * **!!! S'approprier son ordinateur !!!**
 
