@@ -190,7 +190,7 @@ _footer: 'Expérience > Désaturation > **Procédures** > Paliers/Ordinateurs > 
 ## Vitesse de remontée
 
 * 9 à 12 m / minute
-* ... et encore plus lent sur les quelques derniers mètres
+* ... et encore plus lentement sur les quelques derniers mètres
 * Mesurable avec un ordinateur ou à la vitesse des petites bulles
 * Ou tout simplement, rester au niveau du GP
 
