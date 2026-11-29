@@ -364,7 +364,7 @@ _backgroundColor: black
 Plan et textes BIO, sans OGM, ni IA
 Illustrations générées avec OpenAI
 Sous licence Creative Commons (CC BY-NC-SA)
-https://github.com/loiklo/ffessm_cours_theorie_n1
+https://loiklo.github.io/ffessm_cours_theorie_n1/
 Plan : Stéphane Marques (E2/A-17-774459)
 Contenu : Stéphane Marques (E2/A-17-774459) / Alexandre Pierret (E1/A-03-059592)
 Prompts illustration : Alexandre Pierret (E1/A-03-059592)

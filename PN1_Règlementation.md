@@ -421,7 +421,7 @@ _backgroundColor: black
 Plan et textes BIO, sans OGM, ni IA
 Images générées avec OpenAI
 Sous licence Creative Common (CC BY-NC-SA)
-https://github.com/loiklo/ffessm_cours_theorie_n1
+https://loiklo.github.io/ffessm_cours_theorie_n1/
 Plan: Alexandre Pierret (E1/A-03-059592) / Stéphane Marques (E2/A-17-774459)
 Textes et prompts images: Alexandre Pierret
 Relecture et correction: Nourrani Lignier (E4/A-05-246579)
