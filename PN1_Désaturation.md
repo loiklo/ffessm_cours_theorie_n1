@@ -253,7 +253,7 @@ Calcule la quantité d'azote stockée dans l'organisme en temps réel en fonctio
 ---
 ## Les ordinateurs (utilisation)
 
-* N'est pas obligatoire pour les PN1
+* N'est pas obligatoire pour les N1
 * Affiche la profondeur, la durée et le temps avant palier ou les paliers éventuels, ainsi que la vitesse de remontée
 * Permet de planifier ses plongées
 * Peut être "durci" suivant la forme, l'âge, la température, etc...
