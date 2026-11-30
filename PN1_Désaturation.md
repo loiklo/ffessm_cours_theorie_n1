@@ -291,25 +291,27 @@ _footer: 'Expérience > Désaturation > Procédures > Paliers/Ordinateurs > **Re
 _backgroundColor: black
 -->
 # **Remontées anormales**
-*- Remontée rapide*
-*- Interruption de palier*
+*- Remontée trop rapide*
+*- Palier obligatoire non-réalisé*
 *- Remontée isolée*
 *- Remontée trop lente*
 
 ---
 ![bg right fit](media/jetpack.png)
-## Remontée rapide
+## Remontée trop rapide
 
-* Définition : Non-respect de la vitesse de remontée sur plus de 10 m et/ou des paliers obligatoires
+* Définition : Remontée à plus de 15 m / min sur plus de 10 m.
 
 * En moins de 3 minutes, être redescendu à mi-profondeur et faire un palier de 5 mn, puis ajouter 1 mn à 6 m, puis 5 mn à 3 m.
 
 * Ou déclenchement des secours
 
 ---
-## Interruption de palier obligatoire
+## Palier obligatoire non-réalisé
 
-* En moins de 3 minutes, redescendre au niveau du palier interrompu et le reprendre à 0 en le majorant de 3 mn.
+* En moins de 3 minutes, redescendre au niveau du palier interrompu et suivre les instructions de son moyen d décompression en majorant de palier à 3 mètre de 3 min.
+
+* Si pas possible et que le palier non-réalisé était de moins de 3 min, observation pendant 3 h et interdiction de plonger pendant 24 h.
 
 * Ou déclenchement des secours
 
@@ -325,7 +327,7 @@ En cas de remontée seul :
 ![bg right fit](media/escargot.png)
 ## Remontée trop lente
 
-* Les **tables MN90** : en cas de vitesse de remontée inférieure à 15 m / minute, le temps de la remontée doit être intégré dans le temps de plongée et il faut recalculer les paliers.
+* Les **tables MN90** : en cas de vitesse de remontée inférieure à 3 m / min, le temps de la remontée doit être intégré dans le temps de plongée et il faut recalculer les paliers.
 
 * Avec **un ordinateur** : aucun problème puisque le calcul de la désaturation est fait en temps réel.
 
