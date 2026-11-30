@@ -36,7 +36,7 @@ style: |
 ---
 <!--
 _backgroundColor: black
-_footer: v0.1 - 29/11/2026 - CC BY-NC-SA
+_footer: v1.0 - 30/11/2026 - CC BY-NC-SA
 -->
 
 # **Procédures de désaturation N1**
@@ -327,7 +327,7 @@ En cas de remontée seul :
 ![bg right fit](media/escargot.png)
 ## Remontée trop lente
 
-* Les **tables MN90** : en cas de vitesse de remontée inférieure à 3 m / min, le temps de la remontée doit être intégré dans le temps de plongée et il faut recalculer les paliers.
+* Les **tables MN90** : en cas de vitesse de remontée inférieure à 6 m / min, le temps de la remontée doit être intégré dans le temps de plongée et il faut recalculer les paliers.
 
 * Avec **un ordinateur** : aucun problème puisque le calcul de la désaturation est fait en temps réel.
 
