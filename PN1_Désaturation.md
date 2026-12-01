@@ -36,7 +36,7 @@ style: |
 ---
 <!--
 _backgroundColor: black
-_footer: v1.0 - 30/11/2026 - CC BY-NC-SA
+_footer: v1.1 - 01/12/2026 - CC BY-NC-SA
 -->
 
 # **Procédures de désaturation N1**
@@ -158,7 +158,19 @@ Quand la pression augmente :
 * C'est l'**Accident De Désaturation**
 
 ---
-## Symptôme 
+![bg right fit](media/canap.png)
+## Facteurs favorisant l'ADD
+
+* Déshydratation
+* Froid
+* Fatigue, stress, mauvaise forme physique
+* Effort ou essoufflement pendant ou après la plongée
+* Âge
+* Tabac, alcool
+* Exposition longue au soleil
+
+---
+## Symptôme
 
 * Parfois aucun : on ne s'en rend pas compte, ou on ne veut pas s'en rendre compte.
 * Fatigue, perte d'appétit, céphalées, sensation de malaise, trouble de la vision, trouble de l'élocution, ...
@@ -168,13 +180,13 @@ Quand la pression augmente :
 ![bg left fit](media/crosscheck.png)
 ## Conduite à tenir
 
-* En cas d'ADD :
-  - Mise sous oxygène
-  - Déclenchement des secours
-
 * Après la plongée :
   - Se surveiller et surveiller les autres
   - Pas de sport, apnée, avion, altitude
+
+* En cas d'ADD :
+  - Mise sous oxygène
+  - Déclenchement des secours
 
 ---
 <!--
@@ -192,7 +204,7 @@ _footer: 'Expérience > Désaturation > **Procédures** > Paliers/Ordinateurs > 
 * 9 à 12 m / minute
 * ... et encore plus lentement sur les quelques derniers mètres
 * Mesurable avec un ordinateur ou à la vitesse des petites bulles
-* Ou tout simplement, rester au niveau du GP
+* Ou tout simplement, rester au niveau du GP-N4
 
 ---
 ![bg right fit](media/palier_sécu.png)
@@ -309,7 +321,7 @@ _backgroundColor: black
 ---
 ## Palier obligatoire non-réalisé
 
-* En moins de 3 minutes, redescendre au niveau du palier interrompu et suivre les instructions de son moyen d décompression en majorant de palier à 3 mètre de 3 min.
+* En moins de 3 minutes, redescendre au niveau du palier interrompu et suivre les instructions de son moyen d décompression en majorant de 3 min le palier à 3 mètre.
 
 * Si pas possible et que le palier non-réalisé était de moins de 3 min, observation pendant 3 h et interdiction de plonger pendant 24 h.
 
@@ -344,14 +356,13 @@ _footer: 'Expérience > Désaturation > Procédures > Paliers/Ordinateurs > Remo
 
 ## Ce qu'il faut retenir
 
-* Ne pas être sous le GP lors de la descente
-* Suivre le GP lors de l'exploration
-* Ne pas être au-dessus du GP à la remontée
-* En cas de remontée isolée, respecter la vitesse de 9 à 12 m/mn (petites bulles si pas d'ordinateur) et les paliers obligatoires
-* Plonger dans la courbe de sécurité pour s'affranchir des paliers obligatoires
+* Ne pas être sous le GP-N4 lors de la descente et pendant l'exploration
+* Ne pas être au-dessus du GP-N4 à la remontée
+* En cas de remontée isolée, respecter la vitesse de 9 à 12 m/min (petites bulles si pas d'ordinateur) et les paliers obligatoires
+* Plonger dans la courbe de sécurité pour s'affranchir des paliers obligatoires (18 m => 50 min; 20 m => 40 min)
 * Pas d'effort, apnée ou altitude après la plongée
 * Se surveiller et surveiller les autres pendant et après la plongée
-* **!!! S'approprier son ordinateur !!!**
+* Si vous en avez un : **!!! S'approprier son ordinateur !!!**
 
 ---
 <!--
